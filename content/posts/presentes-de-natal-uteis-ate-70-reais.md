@@ -71,4 +71,4 @@ Para presentes que precisam chegar até 24/12, filtre no Mercado Livre por anún
 
 Quer receber achados assim todos os dias? Os links do Achei pra Casa ficam na nossa [página de links]({{< relref "/links" >}}).
 
-*Preços vistos em 09/12/2026 e sujeitos a alteração. Este artigo tem links de afiliado (#publi).*
+*Preços vistos em 09/12/2026 e sujeitos a alteração. Posso ganhar uma comissão pelos links, sem custo extra para você.*

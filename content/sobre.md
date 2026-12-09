@@ -27,7 +27,7 @@ Os achados também aparecem nas redes, em vídeos curtos e pins com ideias para 
 
 ## Aviso de afiliado
 
-Participo dos programas de afiliados do Mercado Livre, Shopee, Amazon e Magazine Luiza. Quando você compra por um link daqui, a loja pode me pagar uma comissão. **O preço para você é o mesmo**, e é isso que mantém o projeto vivo. Os links de compra são marcados como publicidade (#publi), seguindo o guia de publicidade de influenciadores do CONAR.
+Participo dos programas de afiliados do Mercado Livre, Shopee, Amazon e Magazine Luiza. Quando você compra por um link daqui, a loja pode me pagar uma comissão. **O preço para você é o mesmo**, e é isso que mantém o projeto vivo. Sempre aviso que posso ganhar comissão, como pede o guia de publicidade do CONAR.
 
 Preços, frete e estoque são definidos pelas lojas e podem mudar a qualquer momento. Confira tudo na página da loja antes de finalizar a compra. As imagens são ilustrativas; vale sempre o que está no anúncio.
 

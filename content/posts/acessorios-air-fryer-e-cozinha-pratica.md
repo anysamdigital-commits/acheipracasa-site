@@ -78,4 +78,4 @@ Detergente, esponja e bucha no mesmo suporte. A pia fica organizada e a esponja 
 
 Os links de todos os achados ficam reunidos na nossa [página de links]({{< relref "/links" >}}).
 
-*Preços vistos em 09/12/2026 e sujeitos a alteração. Este artigo tem links de afiliado (#publi).*
+*Preços vistos em 09/12/2026 e sujeitos a alteração. Posso ganhar uma comissão pelos links, sem custo extra para você.*

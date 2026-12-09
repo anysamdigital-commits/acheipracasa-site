@@ -4,6 +4,7 @@
   {{- $redes := slice -}}
   {{- with site.Params.telegram }}{{ $redes = $redes | append (dict "n" "Telegram" "u" .) }}{{ end -}}
   {{- with site.Params.instagram }}{{ $redes = $redes | append (dict "n" "Instagram" "u" .) }}{{ end -}}
+  {{- with site.Params.facebook }}{{ $redes = $redes | append (dict "n" "Facebook" "u" .) }}{{ end -}}
   {{- with site.Params.tiktok }}{{ $redes = $redes | append (dict "n" "TikTok" "u" .) }}{{ end -}}
   {{- with site.Params.pinterest }}{{ $redes = $redes | append (dict "n" "Pinterest" "u" .) }}{{ end -}}
   {{- with $redes }}<p class="redes">Siga o Achei pra Casa: {{ range $i, $r := . }}{{ if $i }} · {{ end }}<a href="{{ $r.u }}" rel="noopener" target="_blank">{{ $r.n }}</a>{{ end }}</p>{{ end }}

@@ -11,7 +11,8 @@ summaryLength = 30
   email = "acheipracasa027@gmail.com"
   newsletter_form = ""   # URL do formulário de inscrição quando o serviço de newsletter for criado
   telegram = ""   # preencher quando o canal existir, ex.: https://t.me/acheipracasa
-  instagram = ""
+  instagram = "https://www.instagram.com/acheipracasa027/"
+  facebook = "https://www.facebook.com/profile.php?id=100091334953100"
   tiktok = "https://www.tiktok.com/@acheipracasa027"
   pinterest = "https://br.pinterest.com/acheipracasa027/"
 

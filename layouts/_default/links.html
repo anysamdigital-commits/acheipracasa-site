@@ -9,8 +9,9 @@
   {{ range first 6 (where site.RegularPages "Section" "posts").ByDate.Reverse }}<a class="botao sec" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
   {{ with site.Params.pinterest }}<a class="botao sec" href="{{ . }}">Pinterest</a>{{ end }}
   {{ with site.Params.instagram }}<a class="botao sec" href="{{ . }}">Instagram</a>{{ end }}
+  {{ with site.Params.facebook }}<a class="botao sec" href="{{ . }}">Facebook</a>{{ end }}
   {{ with site.Params.tiktok }}<a class="botao sec" href="{{ . }}">TikTok</a>{{ end }}
   <a class="botao sec" href="{{ "sobre/" | relURL }}">Quem está por trás do Achei pra Casa</a>
 </div>
-<p style="text-align:center;font-size:.85rem">Links de afiliado #publi: comprando por eles você ajuda o projeto sem pagar nada a mais.</p>
+<p style="text-align:center;font-size:.85rem">Comprando pelos links daqui você ajuda o projeto e não paga nada a mais 💚</p>
 {{ end }}
