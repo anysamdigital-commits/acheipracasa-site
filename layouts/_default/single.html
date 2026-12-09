@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article class="post">
+  <h1>{{ .Title }}</h1>
+  {{ if .IsPage }}{{ if eq .Section "posts" }}<p class="meta">Publicado em {{ .Date.Format "02/01/2006" }}{{ with .Lastmod }}{{ if ne . $.Date }} · atualizado em {{ .Format "02/01/2006" }}{{ end }}{{ end }}</p>{{ end }}{{ end }}
+  {{ .Content }}
+</article>
+{{ end }}

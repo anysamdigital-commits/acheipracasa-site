@@ -1,0 +1,26 @@
+baseURL = "https://anysamdigital-commits.github.io/acheipracasa-site/"
+languageCode = "pt-br"
+title = "Achei pra Casa"
+defaultContentLanguage = "pt-br"
+timeZone = "America/Sao_Paulo"
+enableRobotsTXT = true
+summaryLength = 30
+
+[params]
+  descricao = "Achadinhos úteis e baratos para casa, cozinha, organização e limpeza, com preço conferido e link direto para a loja."
+  telegram = ""   # preencher quando o canal existir, ex.: https://t.me/acheipracasa
+  instagram = ""
+  tiktok = ""
+  pinterest = ""
+
+[taxonomies]
+  categoria = "categorias"
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[sitemap]
+  changefreq = "daily"

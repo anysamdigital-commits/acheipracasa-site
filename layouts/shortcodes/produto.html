@@ -1,0 +1,15 @@
+{{- $id := .Get "id" -}}
+{{- $o := index site.Data.ofertas $id -}}
+{{- if $o -}}
+<div class="produto">
+  <div class="produto-info">
+    <h3>{{ $o.produto }}</h3>
+    {{ with .Inner }}<p>{{ . | markdownify }}</p>{{ end }}
+    <p class="preco">{{ $o.preco_txt }} <small>visto em {{ $o.visto_txt }}, sujeito a alteração</small></p>
+    <p class="loja">Vendido no {{ $o.loja_nome }} · nota {{ $o.vendedor_nota }} · {{ $o.vendas_txt }}</p>
+  </div>
+  <a class="botao" href="{{ $o.link_afiliado }}" rel="sponsored nofollow noopener" target="_blank">Ver preço na loja</a>
+</div>
+{{- else -}}
+{{ warnf "produto %s sem oferta em data/ofertas.json" $id }}
+{{- end -}}

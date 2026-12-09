@@ -1,0 +1,30 @@
+:root{--verde:#2F6B5E;--coral:#F26B4F;--mostarda:#F6C344;--creme:#FFF7EC;--grafite:#263238;--areia:#F6E8D6}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--grafite);background:var(--creme);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:0 18px 40px}
+a{color:var(--verde)}
+.topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;max-width:960px;margin:0 auto;padding:14px 18px}
+.topo img{height:52px;width:auto;display:block}
+.topo nav a{margin-left:18px;font-weight:600;text-decoration:none}
+.aviso{background:var(--areia);text-align:center;font-size:.85rem;margin:0;padding:6px 12px}
+h1,h2,h3{color:var(--verde);line-height:1.25}
+.hero{padding:28px 0 8px}
+.botao{display:inline-block;background:var(--coral);color:#fff;font-weight:700;padding:12px 20px;border-radius:12px;text-decoration:none;text-align:center}
+.botao:hover{filter:brightness(.95)}
+.lista{list-style:none;padding:0}
+.lista li{background:#fff;border-radius:14px;padding:14px 18px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.lista li a{font-weight:700;font-size:1.1rem;text-decoration:none}
+.lista li span{display:block;font-size:.8rem;color:#667}
+.lista li p{margin:.3rem 0 0}
+.meta{color:#667;font-size:.9rem}
+.produto{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#fff;border-left:6px solid var(--mostarda);border-radius:14px;padding:16px 18px;margin:18px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.produto h3{margin:0 0 .3rem}
+.produto-info{flex:1 1 320px}
+.produto .preco{font-size:1.3rem;font-weight:800;color:var(--coral);margin:.3rem 0}
+.produto .preco small{display:block;font-size:.75rem;font-weight:400;color:#667}
+.produto .loja{font-size:.85rem;color:#667;margin:0}
+.links{display:flex;flex-direction:column;gap:12px;max-width:440px;margin:20px auto}
+.links .botao{font-size:1.05rem}
+.links .botao.sec{background:var(--verde)}
+.rodape{background:var(--verde);color:var(--creme);text-align:center;padding:24px 18px;font-size:.9rem}
+.rodape a{color:var(--mostarda)}

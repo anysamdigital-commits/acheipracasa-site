@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>Achados úteis e baratos para a sua casa</h1>
+  <p>{{ site.Params.descricao }}</p>
+  {{ with site.Params.telegram }}<a class="botao" href="{{ . }}">Receber as ofertas no Telegram</a>{{ end }}
+</section>
+<h2>Últimos achados</h2>
+<ul class="lista">
+{{ range first 10 (where site.RegularPages "Section" "posts").ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span>{{ .Date.Format "02/01/2006" }}</span><p>{{ .Description }}</p></li>{{ end }}
+</ul>
+{{ end }}
