@@ -23,7 +23,7 @@ Eu passava horas comparando anúncios, lendo avaliações e mandando link para a
 
 ## Vamos conversar?
 
-Os achados também aparecem nas redes, em vídeos curtos e pins com ideias para cada cantinho da casa. Os links de todos os canais ficam na página [Todos os links]({{< relref "links.md" >}}). Se você tem uma dor na sua casa e quer uma ideia de solução, me escreva: anysamconsultoria@gmail.com.
+Os achados também aparecem nas redes, em vídeos curtos e pins com ideias para cada cantinho da casa. Os links de todos os canais ficam na página [Todos os links]({{< relref "links.md" >}}). Se você tem uma dor na sua casa e quer uma ideia de solução, me escreva: acheipracasa027@gmail.com. E se quiser receber os melhores achados da semana, é só se inscrever na newsletter no fim de qualquer página.
 
 ## Aviso de afiliado
 
@@ -33,4 +33,4 @@ Preços, frete e estoque são definidos pelas lojas e podem mudar a qualquer mom
 
 ## Privacidade
 
-Este site não pede cadastro e não coleta dados pessoais. Ao clicar em um link de loja, você passa a seguir a política de privacidade daquela loja, que pode usar cookies para registrar que a visita veio daqui.
+Para ler o site você não precisa se cadastrar. O único dado pessoal que pedimos é o seu e-mail, e só se você escolher assinar a newsletter: ele é usado apenas para enviar a newsletter, não é vendido nem repassado, e você pode cancelar a qualquer momento pelo link no fim de cada e-mail ou pedindo por e-mail (LGPD, Lei 13.709/2018). Ao clicar em um link de loja, você passa a seguir a política de privacidade daquela loja, que pode usar cookies para registrar que a visita veio daqui.

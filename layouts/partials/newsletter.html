@@ -1,0 +1,10 @@
+{{- /* Convite fixo para a newsletter. Com params.newsletter_form preenchido (URL de inscrição do serviço de e-mail), o botão vai para o formulário; sem ele, abre um e-mail pronto para o endereço do projeto. */ -}}
+<section class="newsletter" aria-label="Newsletter">
+  <h2>Receba os melhores achados no seu e-mail</h2>
+  <p>Uma vez por semana: os achadinhos que mais valeram a pena, ideias de organização e alertas de preço bom. Sem spam, e você sai quando quiser.</p>
+  {{- with site.Params.newsletter_form }}
+  <a class="botao" href="{{ . }}" target="_blank" rel="noopener">Quero receber a newsletter</a>
+  {{- else }}
+  <a class="botao" href="mailto:{{ site.Params.email }}?subject=Quero%20receber%20a%20newsletter%20do%20Achei%20pra%20Casa">Quero receber a newsletter</a>
+  {{- end }}
+</section>

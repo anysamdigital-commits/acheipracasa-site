@@ -8,10 +8,12 @@ summaryLength = 30
 
 [params]
   descricao = "Achadinhos úteis e baratos para casa, cozinha, organização e limpeza, com preço conferido e link direto para a loja."
+  email = "acheipracasa027@gmail.com"
+  newsletter_form = ""   # URL do formulário de inscrição quando o serviço de newsletter for criado
   telegram = ""   # preencher quando o canal existir, ex.: https://t.me/acheipracasa
   instagram = ""
-  tiktok = ""
-  pinterest = ""
+  tiktok = "https://www.tiktok.com/@acheipracasa027"
+  pinterest = "https://br.pinterest.com/acheipracasa027/"
 
 [taxonomies]
   categoria = "categorias"
