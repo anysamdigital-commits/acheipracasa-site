@@ -79,4 +79,4 @@ Se o orçamento é curto, comece pelos ganchos (7) e pelas divisórias (6): cust
 
 Os links de todos os achados ficam reunidos na nossa [página de links]({{< relref "/links" >}}).
 
-*Preços vistos em 09/12/2026 e sujeitos a alteração. Posso ganhar uma comissão pelos links, sem custo extra para você.*
+*Preços vistos em 09/12/2026 e sujeitos a alteração.* #publi
