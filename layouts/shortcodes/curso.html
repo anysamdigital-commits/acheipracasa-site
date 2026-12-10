@@ -1,0 +1,9 @@
+{{- /* Bloco de curso online (infoproduto). Uso: {{< curso titulo="..." autor="..." plataforma="Hotmart" link="https://..." >}}texto{{< /curso >}} */ -}}
+<div class="produto curso">
+  <div class="produto-info">
+    <h3>{{ .Get "titulo" }}</h3>
+    {{ with .Inner }}<p>{{ . | markdownify }}</p>{{ end }}
+    <p class="loja">Curso online{{ with .Get "autor" }} de {{ . }}{{ end }} · {{ .Get "plataforma" }}</p>
+  </div>
+  <a class="botao" href="{{ .Get "link" }}" rel="sponsored nofollow noopener" target="_blank">{{ with .Get "botao" }}{{ . }}{{ else }}Conhecer o curso{{ end }}</a>
+</div>
