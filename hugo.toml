@@ -10,7 +10,7 @@ summaryLength = 30
   descricao = "Achadinhos úteis e baratos para casa, cozinha, organização e limpeza, com preço conferido e link direto para a loja."
   email = "acheipracasa027@gmail.com"
   newsletter_form = ""   # URL do formulário de inscrição quando o serviço de newsletter for criado
-  telegram = ""   # preencher quando o canal existir, ex.: https://t.me/acheipracasa
+  telegram = "https://t.me/+z2ulXx5dxJ8wOGYx"   # canal @acheipracasa027, link de convite "blog" (rastreia entradas vindas do site)
   instagram = "https://www.instagram.com/acheipracasa027/"
   facebook = "https://www.facebook.com/profile.php?id=100091334953100"
   tiktok = "https://www.tiktok.com/@acheipracasa027"
