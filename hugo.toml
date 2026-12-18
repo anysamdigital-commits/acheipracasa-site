@@ -9,9 +9,11 @@ summaryLength = 30
 [params]
   descricao = "Achadinhos úteis e baratos para casa, cozinha, organização e limpeza, com preço conferido e link direto para a loja."
   email = "acheipracasa027@gmail.com"
-  newsletter_form = ""   # URL do formulário de inscrição quando o serviço de newsletter for criado
+  newsletter_form = "https://preview.mailerlite.io/forms/2864022/207237611877566063/share"   # página de inscrição do MailerLite (reserva quando o JS não carrega)
+  mailerlite_conta = "2864022"   # conta MailerLite do projeto (acheipracasa027@gmail.com)
+  mailerlite_form = "OhOqdn"     # formulário integrado "Newsletter do blog" (grupo "Blog Achei pra Casa", double opt-in)
   telegram = "https://t.me/+z2ulXx5dxJ8wOGYx"   # canal @acheipracasa027, link de convite "blog" (rastreia entradas vindas do site)
-  instagram = "https://www.instagram.com/acheipracasa027/"
+  instagram = "https://www.instagram.com/achadinhos.da.any_/"
   facebook = "https://www.facebook.com/profile.php?id=100091334953100"
   tiktok = "https://www.tiktok.com/@acheipracasa027"
   pinterest = "https://br.pinterest.com/acheipracasa027/"
